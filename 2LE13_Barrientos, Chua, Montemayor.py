@@ -49,4 +49,27 @@ while True:
             print(f"Total price: {totalPrice}")
             print("Thank you for shopping with us!")
             open("shopee.txt", "w").close()
+
+   def main():
+
+        print("\nMenu:", "\n1. Add items", "\n2. Remove items", "\n3. View cart", "\n4. Checkout")
+
+    while True:
+
+        userOperation = input("\nChoose operation: ")
+
+        if userOperation == "1":
+            addItem()
+        elif userOperation == "2":
+            removeItem()
+        elif userOperation == "3":
+            viewCart()
+        elif userOperation == "4":
+            itemCheckout()
+        else:
+            print("Operation not found. Try again.")
+            print("\nMenu:", "\n1. Add items", "\n2. Remove items", "\n3. View cart", "\n4. Checkout")
+            continue
+
+main()
     
